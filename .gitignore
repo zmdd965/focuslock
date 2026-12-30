@@ -1,0 +1,26 @@
+# Local signing material (never publish private keys)
+*.keystore
+*.jks
+
+# Build output and caches
+src/build/
+.gradle/
+local.properties
+*.class
+*.pyc
+__pycache__/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.iml
+
+# Local assistant workspace data
+.workbuddy/
+
+# Keep only the latest APK in version control
+focuslock-v*.apk
+!focuslock-v2.0.apk
+releases/
